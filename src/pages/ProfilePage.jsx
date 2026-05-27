@@ -3,7 +3,7 @@ import API from '../utils/api';
 import { useAuth } from '../contexts/AuthContext';
 
 export default function ProfilePage() {
-  const { user, logout } = useAuth();
+  const { user } = useAuth();
   const [form, setForm] = useState({ username: user?.username || '', email: user?.email || '', password: '' });
   const [success, setSuccess] = useState('');
   const [error, setError] = useState('');

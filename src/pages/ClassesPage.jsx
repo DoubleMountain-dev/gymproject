@@ -137,6 +137,7 @@ export default function ClassesPage() {
     finally { setLoading(false); }
   };
 
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   useEffect(() => { fetchClasses(); }, [filters]);
 
   useEffect(() => {
